@@ -136,6 +136,12 @@ Every push to `main` triggers [`.github/workflows/deploy.yml`](.github/workflows
 
 ---
 
+## Thanks
+
+[Equibles](https://equibles.com): stock market data API
+
+---
+
 ## ⚠️ Disclaimer
 
 **stonks** is a personal research tool. It is **not** affiliated with NSE, BSE, SEBI, AMFI, or any data vendor. Data may be delayed, incomplete, or inaccurate. Nothing here is financial advice, an investment recommendation, or an offer to buy or sell any security. Use at your own discretion.
